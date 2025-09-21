@@ -1,0 +1,113 @@
+[ @file = "Rez.mc"; @line = 1; ]
+module Rez {
+    [ @file = "Rez.mc"; @line = 1; ]
+    <init> {
+    }
+    [ @file = "Rez.mc"; @line = 2; ]
+    module Drawables {
+        [ @file = "Rez.mc"; @line = 2; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 3; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 4; @position = 19; initialized = true; ]
+        var HomeBackground as Symbol;
+        [ @file = "Rez.mc"; @line = 5; @position = 19; initialized = true; ]
+        var TuneBackground as Symbol;
+        [ @file = "Rez.mc"; @line = 6; @position = 19; initialized = true; ]
+        var Barline as Symbol;
+        [ @file = "Rez.mc"; @line = 7; @position = 19; initialized = true; ]
+        var NoteheadFill as Symbol;
+        [ @file = "Rez.mc"; @line = 8; @position = 19; initialized = true; ]
+        var NoteheadHollow as Symbol;
+        [ @file = "Rez.mc"; @line = 9; @position = 19; initialized = true; ]
+        var LedgerLine as Symbol;
+        [ @file = "Rez.mc"; @line = 10; @position = 19; initialized = true; ]
+        var Dot as Symbol;
+        [ @file = "Rez.mc"; @line = 11; @position = 19; initialized = true; ]
+        var Flat as Symbol;
+        [ @file = "Rez.mc"; @line = 12; @position = 19; initialized = true; ]
+        var Sharp as Symbol;
+        [ @file = "Rez.mc"; @line = 13; @position = 19; initialized = true; ]
+        var Natural as Symbol;
+        [ @file = "Rez.mc"; @line = 14; @position = 19; initialized = true; ]
+        var Stem as Symbol;
+        [ @file = "Rez.mc"; @line = 15; @position = 19; initialized = true; ]
+        var QuaverFlagUp as Symbol;
+        [ @file = "Rez.mc"; @line = 16; @position = 19; initialized = true; ]
+        var QuaverFlagDown as Symbol;
+        [ @file = "Rez.mc"; @line = 17; @position = 19; initialized = true; ]
+        var SemiquaverFlagUp as Symbol;
+        [ @file = "Rez.mc"; @line = 18; @position = 19; initialized = true; ]
+        var SemiquaverFlagDown as Symbol;
+        [ @file = "Rez.mc"; @line = 19; @position = 19; initialized = true; ]
+        var QuaverRest as Symbol;
+        [ @file = "Rez.mc"; @line = 20; @position = 19; initialized = true; ]
+        var CrotchetRest as Symbol;
+        [ @file = "Rez.mc"; @line = 21; @position = 19; initialized = true; ]
+        var UpstemTie as Symbol;
+        [ @file = "Rez.mc"; @line = 22; @position = 19; initialized = true; ]
+        var DownstemTie as Symbol;
+        [ @file = "Rez.mc"; @line = 23; @position = 19; initialized = true; ]
+        var UpstemLongTie as Symbol;
+        [ @file = "Rez.mc"; @line = 24; @position = 19; initialized = true; ]
+        var DownstemLongTie as Symbol;
+        [ @file = "Rez.mc"; @line = 25; @position = 19; initialized = true; ]
+        var TwoFour as Symbol;
+        [ @file = "Rez.mc"; @line = 26; @position = 19; initialized = true; ]
+        var ThreeFour as Symbol;
+        [ @file = "Rez.mc"; @line = 27; @position = 19; initialized = true; ]
+        var FourFour as Symbol;
+        [ @file = "Rez.mc"; @line = 28; @position = 19; initialized = true; ]
+        var SixEight as Symbol;
+        [ @file = "Rez.mc"; @line = 29; @position = 19; initialized = true; ]
+        var SevenEight as Symbol;
+        [ @file = "Rez.mc"; @line = 30; @position = 19; initialized = true; ]
+        var NineEight as Symbol;
+        [ @file = "Rez.mc"; @line = 31; @position = 19; initialized = true; ]
+        var LauncherIcon as Symbol;
+    }
+    [ @file = "Rez.mc"; @line = 33; ]
+    module Fonts {
+        [ @file = "Rez.mc"; @line = 33; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 35; ]
+    module JsonData {
+        [ @file = "Rez.mc"; @line = 35; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 37; ]
+    module Layouts {
+        [ @file = "Rez.mc"; @line = 37; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 39; ]
+    module Menus {
+        [ @file = "Rez.mc"; @line = 39; ]
+        <init> {
+        }
+    }
+    [ @file = "Rez.mc"; @line = 41; ]
+    module Strings {
+        [ @file = "Rez.mc"; @line = 41; ]
+        <init> {
+        }
+        [ @file = "Rez.mc"; @line = 42; ]
+        import Toybox.Lang;
+        [ @file = "Rez.mc"; @line = 43; @position = 19; initialized = true; ]
+        var menu_label_1 as Symbol;
+        [ @file = "Rez.mc"; @line = 44; @position = 19; initialized = true; ]
+        var menu_label_2 as Symbol;
+        [ @file = "Rez.mc"; @line = 45; @position = 19; initialized = true; ]
+        var prompt as Symbol;
+        [ @file = "Rez.mc"; @line = 46; @position = 19; initialized = true; ]
+        var AppName as Symbol;
+    }
+}
+[ @file = "Rez.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,812 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 1; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 2; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 4; ]
+class TuneDelegate extends WatchUi.BehaviorDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 6; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_6_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 7 8 ]
+        %tmp.2 = getv ? :BehaviorDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_6_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 10; ]
+    function onSelect() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_10_24_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 12 8 ]
+        %tmp.2 = getv ? :Math;
+        %tmp.3 = getv function %tmp.2 :rand;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.6 = getv ? :ArrSize;
+        %tmp.7 = mod %tmp.4 %tmp.6;
+        putv self :tuneIdx %tmp.7;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 13 8 ]
+        %tmp.9 = getv ? :tuneArr;
+        %tmp.11 = getv ? :tuneIdx;
+        %tmp.12 = agetv %tmp.9 %tmp.11;
+        putv self :viewTune %tmp.12;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 14 8 ]
+        %tmp.13 = getm $.Toybox.WatchUi;
+        %tmp.14 = getv function %tmp.13 :switchToView;
+        %tmp.18 = getv ? :TuneView;
+        %tmp.15 = newc %tmp.18 ();
+        %tmp.22 = getv ? :TuneDelegate;
+        %tmp.19 = newc %tmp.22 ();
+        %tmp.23 = getm $.Toybox.WatchUi;
+        %tmp.24 = getv %tmp.23 :SLIDE_IMMEDIATE;
+        invoke %tmp.13 %tmp.14(%tmp.15, %tmp.19, %tmp.24);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 15 8 ]
+        %tmp.25 = true;
+        ret %tmp.25;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_10_24_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 18; ]
+    function onPreviousPage() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 21 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_stop" ]
+        %count.1 = local;
+        %tmp.1 = 0;
+        lputv %count.1 %tmp.1;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 22 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_stop" ]
+        %iniIdx.2 = local;
+        %tmp.3 = getv ? :keyIdx;
+        lputv %iniIdx.2 %tmp.3;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 23 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_stop" ]
+        %checkIdx.3 = local;
+        %tmp.5 = getv ? :keyIdx;
+        %tmp.6 = 1;
+        %tmp.7 = sub %tmp.5 %tmp.6;
+        lputv %checkIdx.3 %tmp.7;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 24 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_stop" ]
+        %IdxArray.4 = local;
+        %tmp.8 = newa Array<Number> 0;
+        lputv %IdxArray.4 %tmp.8;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 25 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_stmt:
+        %tmp.10 = getv ? :tuneSymbol;
+        %tmp.12 = const :jig;
+        %tmp.13 = eq %tmp.10 %tmp.12;
+        bf %tmp.13 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 26 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_19_begin:
+        %tmp.15 = lgetv %checkIdx.3;
+        %tmp.16 = 0;
+        %tmp.17 = gte %tmp.15 %tmp.16;
+        %tmp.18 = dup %tmp.17;
+        bf %tmp.18 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_36_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_36_true:
+        %tmp.20 = lgetv %count.1;
+        %tmp.21 = 2;
+        %tmp.22 = lt %tmp.20 %tmp.21;
+        %tmp.23 = and %tmp.17 %tmp.22;
+        push %tmp.23;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_36_end:
+        %tmp.24 = phi [%tmp.18 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_19_begin] [%tmp.23 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_36_true] [%tmp.24 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_36_end];
+        bf %tmp.24 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 27 16 ]
+        %tmp.25 = self;
+        %tmp.26 = getv function %tmp.25 :getJigArray;
+        %tmp.28 = getv ? :keySymbols;
+        %tmp.30 = lgetv %checkIdx.3;
+        %tmp.31 = agetv %tmp.28 %tmp.30;
+        invoke %tmp.25 %tmp.26(%tmp.31);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 28 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_16_if_stmt:
+        %tmp.33 = getv ? :ArrSize;
+        %tmp.34 = 0;
+        %tmp.35 = gt %tmp.33 %tmp.34;
+        bf %tmp.35 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 29 20 ]
+        %tmp.36 = lgetv %IdxArray.4;
+        %tmp.37 = getv function %tmp.36 :add;
+        %tmp.39 = lgetv %checkIdx.3;
+        invoke %tmp.36 %tmp.37(%tmp.39);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 30 20 ]
+        %tmp.42 = lgetv %count.1;
+        %tmp.43 = add %tmp.42 1;
+        lputv %count.1 %tmp.43;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_28_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 32 16 ]
+        %tmp.46 = lgetv %checkIdx.3;
+        %tmp.47 = sub %tmp.46 1;
+        lputv %checkIdx.3 %tmp.47;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_47_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_26_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 34 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_stmt:
+        %tmp.49 = lgetv %count.1;
+        %tmp.50 = 2;
+        %tmp.51 = eq %tmp.49 %tmp.50;
+        bf %tmp.51 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 35 16 ]
+        %tmp.53 = lgetv %IdxArray.4;
+        %tmp.55 = getv ? :Math;
+        %tmp.56 = getv function %tmp.55 :rand;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        %tmp.58 = 2;
+        %tmp.59 = mod %tmp.57 %tmp.58;
+        %tmp.60 = agetv %tmp.53 %tmp.59;
+        putv self :keyIdx %tmp.60;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_28_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 36 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_stmt:
+        %tmp.62 = lgetv %count.1;
+        %tmp.63 = 1;
+        %tmp.64 = eq %tmp.62 %tmp.63;
+        bf %tmp.64 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 37 16 ]
+        %tmp.66 = lgetv %IdxArray.4;
+        %tmp.67 = 0;
+        %tmp.68 = agetv %tmp.66 %tmp.67;
+        putv self :keyIdx %tmp.68;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 38 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_19_if_stmt:
+        %tmp.70 = lgetv %count.1;
+        %tmp.71 = 0;
+        %tmp.72 = eq %tmp.70 %tmp.71;
+        bf %tmp.72 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 39 16 ]
+        %tmp.74 = lgetv %iniIdx.2;
+        putv self :keyIdx %tmp.74;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_38_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_36_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_34_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 41 12 ]
+        %tmp.75 = self;
+        %tmp.76 = getv function %tmp.75 :getJigArray;
+        %tmp.78 = getv ? :keySymbols;
+        %tmp.80 = getv ? :keyIdx;
+        %tmp.81 = agetv %tmp.78 %tmp.80;
+        invoke %tmp.75 %tmp.76(%tmp.81);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_32_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 42 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_stmt:
+        %tmp.83 = getv ? :tuneSymbol;
+        %tmp.85 = const :reel;
+        %tmp.86 = eq %tmp.83 %tmp.85;
+        bf %tmp.86 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 43 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_19_begin:
+        %tmp.88 = lgetv %checkIdx.3;
+        %tmp.89 = 0;
+        %tmp.90 = gte %tmp.88 %tmp.89;
+        %tmp.91 = dup %tmp.90;
+        bf %tmp.91 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_36_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_36_true:
+        %tmp.93 = lgetv %count.1;
+        %tmp.94 = 2;
+        %tmp.95 = lt %tmp.93 %tmp.94;
+        %tmp.96 = and %tmp.90 %tmp.95;
+        push %tmp.96;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_36_end:
+        %tmp.97 = phi [%tmp.91 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_19_begin] [%tmp.96 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_36_true] [%tmp.97 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_36_end];
+        bf %tmp.97 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 44 16 ]
+        %tmp.98 = self;
+        %tmp.99 = getv function %tmp.98 :getReelArray;
+        %tmp.101 = getv ? :keySymbols;
+        %tmp.103 = lgetv %checkIdx.3;
+        %tmp.104 = agetv %tmp.101 %tmp.103;
+        invoke %tmp.98 %tmp.99(%tmp.104);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 45 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_16_if_stmt:
+        %tmp.106 = getv ? :ArrSize;
+        %tmp.107 = 0;
+        %tmp.108 = gt %tmp.106 %tmp.107;
+        bf %tmp.108 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 46 20 ]
+        %tmp.109 = lgetv %IdxArray.4;
+        %tmp.110 = getv function %tmp.109 :add;
+        %tmp.112 = lgetv %checkIdx.3;
+        invoke %tmp.109 %tmp.110(%tmp.112);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 47 20 ]
+        %tmp.115 = lgetv %count.1;
+        %tmp.116 = add %tmp.115 1;
+        lputv %count.1 %tmp.116;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_45_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 49 16 ]
+        %tmp.119 = lgetv %checkIdx.3;
+        %tmp.120 = sub %tmp.119 1;
+        lputv %checkIdx.3 %tmp.120;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_47_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_43_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 51 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_stmt:
+        %tmp.122 = lgetv %count.1;
+        %tmp.123 = 2;
+        %tmp.124 = eq %tmp.122 %tmp.123;
+        bf %tmp.124 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 52 16 ]
+        %tmp.126 = lgetv %IdxArray.4;
+        %tmp.128 = getv ? :Math;
+        %tmp.129 = getv function %tmp.128 :rand;
+        %tmp.130 = invoke %tmp.128 %tmp.129();
+        %tmp.131 = 2;
+        %tmp.132 = mod %tmp.130 %tmp.131;
+        %tmp.133 = agetv %tmp.126 %tmp.132;
+        putv self :keyIdx %tmp.133;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_28_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 53 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_stmt:
+        %tmp.135 = lgetv %count.1;
+        %tmp.136 = 1;
+        %tmp.137 = eq %tmp.135 %tmp.136;
+        bf %tmp.137 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 54 16 ]
+        %tmp.139 = lgetv %IdxArray.4;
+        %tmp.140 = 0;
+        %tmp.141 = agetv %tmp.139 %tmp.140;
+        putv self :keyIdx %tmp.141;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 55 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_19_if_stmt:
+        %tmp.143 = lgetv %count.1;
+        %tmp.144 = 0;
+        %tmp.145 = eq %tmp.143 %tmp.144;
+        bf %tmp.145 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 56 16 ]
+        %tmp.147 = lgetv %iniIdx.2;
+        putv self :keyIdx %tmp.147;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_55_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_53_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_51_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 58 12 ]
+        %tmp.148 = self;
+        %tmp.149 = getv function %tmp.148 :getReelArray;
+        %tmp.151 = getv ? :keySymbols;
+        %tmp.153 = getv ? :keyIdx;
+        %tmp.154 = agetv %tmp.151 %tmp.153;
+        invoke %tmp.148 %tmp.149(%tmp.154);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 59 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_15_if_stmt:
+        %tmp.156 = getv ? :tuneSymbol;
+        %tmp.158 = const :other;
+        %tmp.159 = eq %tmp.156 %tmp.158;
+        bf %tmp.159 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 60 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_test:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_19_begin:
+        %tmp.161 = lgetv %checkIdx.3;
+        %tmp.162 = 0;
+        %tmp.163 = gte %tmp.161 %tmp.162;
+        %tmp.164 = dup %tmp.163;
+        bf %tmp.164 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_36_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_36_true:
+        %tmp.166 = lgetv %count.1;
+        %tmp.167 = 2;
+        %tmp.168 = lt %tmp.166 %tmp.167;
+        %tmp.169 = and %tmp.163 %tmp.168;
+        push %tmp.169;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_36_end:
+        %tmp.170 = phi [%tmp.164 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_19_begin] [%tmp.169 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_36_true] [%tmp.170 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_36_end];
+        bf %tmp.170 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 61 16 ]
+        %tmp.171 = self;
+        %tmp.172 = getv function %tmp.171 :getOtherArray;
+        %tmp.174 = getv ? :keySymbols;
+        %tmp.176 = lgetv %checkIdx.3;
+        %tmp.177 = agetv %tmp.174 %tmp.176;
+        invoke %tmp.171 %tmp.172(%tmp.177);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 62 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_16_if_stmt:
+        %tmp.179 = getv ? :ArrSize;
+        %tmp.180 = 0;
+        %tmp.181 = gt %tmp.179 %tmp.180;
+        bf %tmp.181 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 63 20 ]
+        %tmp.182 = lgetv %IdxArray.4;
+        %tmp.183 = getv function %tmp.182 :add;
+        %tmp.185 = lgetv %checkIdx.3;
+        invoke %tmp.182 %tmp.183(%tmp.185);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 64 20 ]
+        %tmp.188 = lgetv %count.1;
+        %tmp.189 = add %tmp.188 1;
+        lputv %count.1 %tmp.189;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_62_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 66 16 ]
+        %tmp.192 = lgetv %checkIdx.3;
+        %tmp.193 = sub %tmp.192 1;
+        lputv %checkIdx.3 %tmp.193;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_47_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_60_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 68 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_stmt:
+        %tmp.195 = lgetv %count.1;
+        %tmp.196 = 2;
+        %tmp.197 = eq %tmp.195 %tmp.196;
+        bf %tmp.197 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 69 16 ]
+        %tmp.199 = lgetv %IdxArray.4;
+        %tmp.201 = getv ? :Math;
+        %tmp.202 = getv function %tmp.201 :rand;
+        %tmp.203 = invoke %tmp.201 %tmp.202();
+        %tmp.204 = 2;
+        %tmp.205 = mod %tmp.203 %tmp.204;
+        %tmp.206 = agetv %tmp.199 %tmp.205;
+        putv self :keyIdx %tmp.206;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_28_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 70 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_stmt:
+        %tmp.208 = lgetv %count.1;
+        %tmp.209 = 1;
+        %tmp.210 = eq %tmp.208 %tmp.209;
+        bf %tmp.210 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 71 16 ]
+        %tmp.212 = lgetv %IdxArray.4;
+        %tmp.213 = 0;
+        %tmp.214 = agetv %tmp.212 %tmp.213;
+        putv self :keyIdx %tmp.214;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 72 19 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_19_if_stmt:
+        %tmp.216 = lgetv %count.1;
+        %tmp.217 = 0;
+        %tmp.218 = eq %tmp.216 %tmp.217;
+        bf %tmp.218 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_19_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 73 16 ]
+        %tmp.220 = lgetv %iniIdx.2;
+        putv self :keyIdx %tmp.220;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_19_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_72_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_70_19_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_68_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 75 12 ]
+        %tmp.221 = self;
+        %tmp.222 = getv function %tmp.221 :getOtherArray;
+        %tmp.224 = getv ? :keySymbols;
+        %tmp.226 = getv ? :keyIdx;
+        %tmp.227 = agetv %tmp.224 %tmp.226;
+        invoke %tmp.221 %tmp.222(%tmp.227);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_59_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_42_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_25_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 78 8 ]
+        %tmp.229 = getv ? :Math;
+        %tmp.230 = getv function %tmp.229 :rand;
+        %tmp.231 = invoke %tmp.229 %tmp.230();
+        %tmp.233 = getv ? :ArrSize;
+        %tmp.234 = mod %tmp.231 %tmp.233;
+        putv self :tuneIdx %tmp.234;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 79 8 ]
+        %tmp.236 = getv ? :tuneArr;
+        %tmp.238 = getv ? :tuneIdx;
+        %tmp.239 = agetv %tmp.236 %tmp.238;
+        putv self :viewTune %tmp.239;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 80 8 ]
+        %tmp.240 = getm $.Toybox.WatchUi;
+        %tmp.241 = getv function %tmp.240 :switchToView;
+        %tmp.245 = getv ? :TuneView;
+        %tmp.242 = newc %tmp.245 ();
+        %tmp.249 = getv ? :TuneDelegate;
+        %tmp.246 = newc %tmp.249 ();
+        %tmp.250 = getm $.Toybox.WatchUi;
+        %tmp.251 = getv %tmp.250 :SLIDE_IMMEDIATE;
+        invoke %tmp.240 %tmp.241(%tmp.242, %tmp.246, %tmp.251);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 81 8 ]
+        %tmp.252 = true;
+        ret %tmp.252;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_18_30_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 84; ]
+    function onNextPage() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 87 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_stop" ]
+        %iniIdx.1 = local;
+        %tmp.2 = getv ? :keyIdx;
+        lputv %iniIdx.1 %tmp.2;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 88 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_stop" ]
+        %checkIdx.2 = local;
+        %tmp.4 = getv ? :keyIdx;
+        lputv %checkIdx.2 %tmp.4;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 89 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_8_if_stmt:
+        %tmp.6 = lgetv %checkIdx.2;
+        %tmp.7 = 2;
+        %tmp.8 = mod %tmp.6 %tmp.7;
+        %tmp.9 = 0;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 90 12 ]
+        %tmp.13 = lgetv %checkIdx.2;
+        %tmp.14 = sub %tmp.13 1;
+        lputv %checkIdx.2 %tmp.14;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 91 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_12_if_stmt:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_16_begin:
+        %tmp.16 = lgetv %checkIdx.2;
+        %tmp.17 = 3;
+        %tmp.18 = lte %tmp.16 %tmp.17;
+        %tmp.19 = dup %tmp.18;
+        bf %tmp.19 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_33_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_33_true:
+        %tmp.21 = getv ? :Math;
+        %tmp.22 = getv function %tmp.21 :rand;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        %tmp.24 = 2;
+        %tmp.25 = mod %tmp.23 %tmp.24;
+        %tmp.26 = 1;
+        %tmp.27 = eq %tmp.25 %tmp.26;
+        %tmp.28 = and %tmp.18 %tmp.27;
+        push %tmp.28;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_33_end:
+        %tmp.29 = phi [%tmp.19 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_16_begin] [%tmp.28 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_33_true] [%tmp.29 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_33_end];
+        bf %tmp.29 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_55_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 92 16 ]
+        %tmp.30 = lgetv %checkIdx.2;
+        %tmp.31 = 6;
+        %tmp.32 = add %tmp.30 %tmp.31;
+        lputv %checkIdx.2 %tmp.32;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_55_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_91_12_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_31_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_89_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 95 8 ]
+        %tmp.33 = lgetv %checkIdx.2;
+        %tmp.34 = 2;
+        %tmp.35 = add %tmp.33 %tmp.34;
+        lputv %checkIdx.2 %tmp.35;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 96 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_stmt:
+        %tmp.37 = getv ? :tuneSymbol;
+        %tmp.39 = const :jig;
+        %tmp.40 = eq %tmp.37 %tmp.39;
+        bf %tmp.40 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 97 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_test:
+        %tmp.42 = lgetv %checkIdx.2;
+        %tmp.43 = 15;
+        %tmp.44 = lte %tmp.42 %tmp.43;
+        bf %tmp.44 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 98 16 ]
+        %tmp.45 = self;
+        %tmp.46 = getv function %tmp.45 :getJigArray;
+        %tmp.48 = getv ? :keySymbols;
+        %tmp.50 = lgetv %checkIdx.2;
+        %tmp.51 = agetv %tmp.48 %tmp.50;
+        invoke %tmp.45 %tmp.46(%tmp.51);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 99 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_16_if_stmt:
+        %tmp.53 = getv ? :ArrSize;
+        %tmp.54 = 0;
+        %tmp.55 = gt %tmp.53 %tmp.54;
+        bf %tmp.55 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 100 20 ]
+        %tmp.57 = lgetv %checkIdx.2;
+        putv self :keyIdx %tmp.57;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 101 20 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_99_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 103 16 ]
+        %tmp.58 = lgetv %checkIdx.2;
+        %tmp.59 = 2;
+        %tmp.60 = add %tmp.58 %tmp.59;
+        lputv %checkIdx.2 %tmp.60;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_97_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 105 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_12_if_stmt:
+        %tmp.62 = lgetv %checkIdx.2;
+        %tmp.63 = 15;
+        %tmp.64 = gt %tmp.62 %tmp.63;
+        bf %tmp.64 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 106 16 ]
+        %tmp.66 = lgetv %iniIdx.1;
+        putv self :keyIdx %tmp.66;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_31_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_105_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 108 12 ]
+        %tmp.67 = self;
+        %tmp.68 = getv function %tmp.67 :getJigArray;
+        %tmp.70 = getv ? :keySymbols;
+        %tmp.72 = getv ? :keyIdx;
+        %tmp.73 = agetv %tmp.70 %tmp.72;
+        invoke %tmp.67 %tmp.68(%tmp.73);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_32_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 109 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_stmt:
+        %tmp.75 = getv ? :tuneSymbol;
+        %tmp.77 = const :reel;
+        %tmp.78 = eq %tmp.75 %tmp.77;
+        bf %tmp.78 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 110 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_test:
+        %tmp.80 = lgetv %checkIdx.2;
+        %tmp.81 = 15;
+        %tmp.82 = lte %tmp.80 %tmp.81;
+        bf %tmp.82 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 111 16 ]
+        %tmp.83 = self;
+        %tmp.84 = getv function %tmp.83 :getReelArray;
+        %tmp.86 = getv ? :keySymbols;
+        %tmp.88 = lgetv %checkIdx.2;
+        %tmp.89 = agetv %tmp.86 %tmp.88;
+        invoke %tmp.83 %tmp.84(%tmp.89);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 112 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_16_if_stmt:
+        %tmp.91 = getv ? :ArrSize;
+        %tmp.92 = 0;
+        %tmp.93 = gt %tmp.91 %tmp.92;
+        bf %tmp.93 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 113 20 ]
+        %tmp.95 = lgetv %checkIdx.2;
+        putv self :keyIdx %tmp.95;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 114 20 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_112_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 116 16 ]
+        %tmp.96 = lgetv %checkIdx.2;
+        %tmp.97 = 2;
+        %tmp.98 = add %tmp.96 %tmp.97;
+        lputv %checkIdx.2 %tmp.98;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_110_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 118 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_12_if_stmt:
+        %tmp.100 = lgetv %checkIdx.2;
+        %tmp.101 = 15;
+        %tmp.102 = gt %tmp.100 %tmp.101;
+        bf %tmp.102 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 119 16 ]
+        %tmp.104 = lgetv %iniIdx.1;
+        putv self :keyIdx %tmp.104;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_31_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_118_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 121 12 ]
+        %tmp.105 = self;
+        %tmp.106 = getv function %tmp.105 :getReelArray;
+        %tmp.108 = getv ? :keySymbols;
+        %tmp.110 = getv ? :keyIdx;
+        %tmp.111 = agetv %tmp.108 %tmp.110;
+        invoke %tmp.105 %tmp.106(%tmp.111);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 122 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_15_if_stmt:
+        %tmp.113 = getv ? :tuneSymbol;
+        %tmp.115 = const :other;
+        %tmp.116 = eq %tmp.113 %tmp.115;
+        bf %tmp.116 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 123 12 ]
+        while @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_test @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_test:
+        %tmp.118 = lgetv %checkIdx.2;
+        %tmp.119 = 15;
+        %tmp.120 = lte %tmp.118 %tmp.119;
+        bf %tmp.120 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_begin:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_35_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 124 16 ]
+        %tmp.121 = self;
+        %tmp.122 = getv function %tmp.121 :getOtherArray;
+        %tmp.124 = getv ? :keySymbols;
+        %tmp.126 = lgetv %checkIdx.2;
+        %tmp.127 = agetv %tmp.124 %tmp.126;
+        invoke %tmp.121 %tmp.122(%tmp.127);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 125 16 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_16_if_stmt:
+        %tmp.129 = getv ? :ArrSize;
+        %tmp.130 = 0;
+        %tmp.131 = gt %tmp.129 %tmp.130;
+        bf %tmp.131 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_16_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_33_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 126 20 ]
+        %tmp.133 = lgetv %checkIdx.2;
+        putv self :keyIdx %tmp.133;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 127 20 ]
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_33_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_16_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_125_16_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 129 16 ]
+        %tmp.134 = lgetv %checkIdx.2;
+        %tmp.135 = 2;
+        %tmp.136 = add %tmp.134 %tmp.135;
+        lputv %checkIdx.2 %tmp.136;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_35_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_test;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_123_12_while_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 131 12 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_12_if_stmt:
+        %tmp.138 = lgetv %checkIdx.2;
+        %tmp.139 = 15;
+        %tmp.140 = gt %tmp.138 %tmp.139;
+        bf %tmp.140 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_12_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_31_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 132 16 ]
+        %tmp.142 = lgetv %iniIdx.1;
+        putv self :keyIdx %tmp.142;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_31_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_12_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_131_12_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 134 12 ]
+        %tmp.143 = self;
+        %tmp.144 = getv function %tmp.143 :getOtherArray;
+        %tmp.146 = getv ? :keySymbols;
+        %tmp.148 = getv ? :keyIdx;
+        %tmp.149 = agetv %tmp.146 %tmp.148;
+        invoke %tmp.143 %tmp.144(%tmp.149);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_122_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_109_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_96_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 136 8 ]
+        %tmp.151 = getv ? :System;
+        %tmp.152 = getv function %tmp.151 :println;
+        %tmp.154 = getv ? :keyIdx;
+        invoke %tmp.151 %tmp.152(%tmp.154);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 138 8 ]
+        %tmp.156 = getv ? :Math;
+        %tmp.157 = getv function %tmp.156 :rand;
+        %tmp.158 = invoke %tmp.156 %tmp.157();
+        %tmp.160 = getv ? :ArrSize;
+        %tmp.161 = mod %tmp.158 %tmp.160;
+        putv self :tuneIdx %tmp.161;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 139 8 ]
+        %tmp.163 = getv ? :tuneArr;
+        %tmp.165 = getv ? :tuneIdx;
+        %tmp.166 = agetv %tmp.163 %tmp.165;
+        putv self :viewTune %tmp.166;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 140 8 ]
+        %tmp.167 = getm $.Toybox.WatchUi;
+        %tmp.168 = getv function %tmp.167 :switchToView;
+        %tmp.172 = getv ? :TuneView;
+        %tmp.169 = newc %tmp.172 ();
+        %tmp.176 = getv ? :TuneDelegate;
+        %tmp.173 = newc %tmp.176 ();
+        %tmp.177 = getm $.Toybox.WatchUi;
+        %tmp.178 = getv %tmp.177 :SLIDE_IMMEDIATE;
+        invoke %tmp.167 %tmp.168(%tmp.169, %tmp.173, %tmp.178);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 141 8 ]
+        %tmp.179 = true;
+        ret %tmp.179;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_84_25_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 144; ]
+    function onBack() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_144_22_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 145 8 ]
+        %tmp.1 = getm $.Toybox.WatchUi;
+        %tmp.2 = getv function %tmp.1 :popView;
+        %tmp.3 = getm $.Toybox.WatchUi;
+        %tmp.4 = getv %tmp.3 :SLIDE_IMMEDIATE;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc" 146 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneDelegate_mc_144_22_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneDelegate.mc"; @line = 1; ]
+<init> {
+}

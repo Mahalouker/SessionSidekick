@@ -1,0 +1,302 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc"; @line = 3; ]
+function getOtherArray(item as Symbol) as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_3_47_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 4 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_stmt:
+    %tmp.2 = lgetv %item;
+    %tmp.4 = const :m22;
+    %tmp.5 = eq %tmp.2 %tmp.4;
+    bf %tmp.5 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_22_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 6 8 ]
+    %tmp.6 = 0;
+    putv self :keyIdx %tmp.6;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 7 12 ]
+    %tmp.7 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.7;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_22_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 9 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_stmt:
+    %tmp.9 = lgetv %item;
+    %tmp.11 = const :M22;
+    %tmp.12 = eq %tmp.9 %tmp.11;
+    bf %tmp.12 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 11 8 ]
+    %tmp.13 = 1;
+    putv self :keyIdx %tmp.13;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 12 8 ]
+    %tmp.14 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.14;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 14 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_stmt:
+    %tmp.16 = lgetv %item;
+    %tmp.18 = const :m11;
+    %tmp.19 = eq %tmp.16 %tmp.18;
+    bf %tmp.19 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 16 8 ]
+    %tmp.20 = 2;
+    putv self :keyIdx %tmp.20;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 17 8 ]
+    %tmp.21 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.21;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 19 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_stmt:
+    %tmp.23 = lgetv %item;
+    %tmp.25 = const :M11;
+    %tmp.26 = eq %tmp.23 %tmp.25;
+    bf %tmp.26 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 21 8 ]
+    %tmp.27 = 3;
+    putv self :keyIdx %tmp.27;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 22 8 ]
+    %tmp.28 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.28;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 24 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_stmt:
+    %tmp.30 = lgetv %item;
+    %tmp.32 = const :m0;
+    %tmp.33 = eq %tmp.30 %tmp.32;
+    bf %tmp.33 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 26 8 ]
+    %tmp.34 = 4;
+    putv self :keyIdx %tmp.34;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 27 8 ]
+    %tmp.35 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.35;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 29 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_stmt:
+    %tmp.37 = lgetv %item;
+    %tmp.39 = const :M0;
+    %tmp.40 = eq %tmp.37 %tmp.39;
+    bf %tmp.40 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 31 8 ]
+    %tmp.41 = 5;
+    putv self :keyIdx %tmp.41;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 32 8 ]
+    %tmp.42 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.42;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 34 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_stmt:
+    %tmp.44 = lgetv %item;
+    %tmp.46 = const :m1;
+    %tmp.47 = eq %tmp.44 %tmp.46;
+    bf %tmp.47 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 36 8 ]
+    %tmp.48 = 6;
+    putv self :keyIdx %tmp.48;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 37 8 ]
+    %tmp.49 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.49;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 39 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_stmt:
+    %tmp.51 = lgetv %item;
+    %tmp.53 = const :M1;
+    %tmp.54 = eq %tmp.51 %tmp.53;
+    bf %tmp.54 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 41 8 ]
+    %tmp.55 = 7;
+    putv self :keyIdx %tmp.55;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 42 8 ]
+    %tmp.56 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.56;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 44 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_stmt:
+    %tmp.58 = lgetv %item;
+    %tmp.60 = const :m2;
+    %tmp.61 = eq %tmp.58 %tmp.60;
+    bf %tmp.61 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 46 8 ]
+    %tmp.62 = 8;
+    putv self :keyIdx %tmp.62;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 47 8 ]
+    %tmp.63 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.63;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 49 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_stmt:
+    %tmp.65 = lgetv %item;
+    %tmp.67 = const :M2;
+    %tmp.68 = eq %tmp.65 %tmp.67;
+    bf %tmp.68 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 51 8 ]
+    %tmp.69 = 9;
+    putv self :keyIdx %tmp.69;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 52 8 ]
+    %tmp.70 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.70;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 54 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_stmt:
+    %tmp.72 = lgetv %item;
+    %tmp.74 = const :m3;
+    %tmp.75 = eq %tmp.72 %tmp.74;
+    bf %tmp.75 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 56 8 ]
+    %tmp.76 = 10;
+    putv self :keyIdx %tmp.76;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 57 8 ]
+    %tmp.77 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.77;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 59 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_stmt:
+    %tmp.79 = lgetv %item;
+    %tmp.81 = const :M3;
+    %tmp.82 = eq %tmp.79 %tmp.81;
+    bf %tmp.82 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 61 8 ]
+    %tmp.83 = 11;
+    putv self :keyIdx %tmp.83;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 62 8 ]
+    %tmp.84 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.84;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 64 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_stmt:
+    %tmp.86 = lgetv %item;
+    %tmp.88 = const :m4;
+    %tmp.89 = eq %tmp.86 %tmp.88;
+    bf %tmp.89 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 66 8 ]
+    %tmp.90 = 12;
+    putv self :keyIdx %tmp.90;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 67 8 ]
+    %tmp.91 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.91;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 69 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_stmt:
+    %tmp.93 = lgetv %item;
+    %tmp.95 = const :M4;
+    %tmp.96 = eq %tmp.93 %tmp.95;
+    bf %tmp.96 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 71 8 ]
+    %tmp.97 = 13;
+    putv self :keyIdx %tmp.97;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 72 8 ]
+    %tmp.98 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.98;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 74 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_stmt:
+    %tmp.100 = lgetv %item;
+    %tmp.102 = const :m5;
+    %tmp.103 = eq %tmp.100 %tmp.102;
+    bf %tmp.103 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 76 8 ]
+    %tmp.104 = 14;
+    putv self :keyIdx %tmp.104;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 77 8 ]
+    %tmp.105 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.105;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 79 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_11_if_stmt:
+    %tmp.107 = lgetv %item;
+    %tmp.109 = const :M5;
+    %tmp.110 = eq %tmp.107 %tmp.109;
+    bf %tmp.110 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 81 8 ]
+    %tmp.111 = 15;
+    putv self :keyIdx %tmp.111;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 82 8 ]
+    %tmp.112 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.112;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_79_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_74_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_69_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_64_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_59_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_54_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_49_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_44_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_39_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_34_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_29_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_24_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_19_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_14_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_9_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_4_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc" 86 4 ]
+    %tmp.114 = getv ? :tuneArr;
+    %tmp.115 = getv function %tmp.114 :size;
+    %tmp.116 = invoke %tmp.114 %tmp.115();
+    putv self :ArrSize %tmp.116;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getOtherArray_mc_3_47_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getOtherArray.mc"; @line = 1; ]
+<init> {
+}

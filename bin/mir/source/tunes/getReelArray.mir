@@ -1,0 +1,788 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc"; @line = 3; ]
+function getReelArray(item as Symbol) as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_3_46_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 4 4 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_stmt:
+    %tmp.2 = lgetv %item;
+    %tmp.4 = const :m22;
+    %tmp.5 = eq %tmp.2 %tmp.4;
+    bf %tmp.5 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_22_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 6 8 ]
+    %tmp.6 = 0;
+    putv self :keyIdx %tmp.6;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 7 12 ]
+    %tmp.7 = newa Array<ABCtune> 3;
+    %tmp.11 = getv ? :ABCtune;
+    %tmp.12 = "The Old Maid of Galway";
+    %tmp.13 = "4/4";
+    %tmp.14 = "1/8";
+    %tmp.15 = "Gm";
+    %tmp.16 = "|GD D/D/D GDFD|CDB,C DGGF|";
+    %tmp.8 = newc %tmp.11 (%tmp.12, %tmp.13, %tmp.14, %tmp.15, %tmp.16);
+    %tmp.17 = dup %tmp.7;
+    %tmp.18 = aputv %tmp.17 0 %tmp.8;
+    %tmp.22 = getv ? :ABCtune;
+    %tmp.23 = "Anne Lacey's";
+    %tmp.24 = "4/4";
+    %tmp.25 = "1/8";
+    %tmp.26 = "Gm";
+    %tmp.27 = "|G2GF GBGA|BGFD CBDF|";
+    %tmp.19 = newc %tmp.22 (%tmp.23, %tmp.24, %tmp.25, %tmp.26, %tmp.27);
+    %tmp.28 = dup %tmp.18;
+    %tmp.29 = aputv %tmp.28 1 %tmp.19;
+    %tmp.33 = getv ? :ABCtune;
+    %tmp.34 = "Catharsis";
+    %tmp.35 = "4/4";
+    %tmp.36 = "1/8";
+    %tmp.37 = "Gm";
+    %tmp.38 = "|:DGGF DGGF|DFGA B/A/G AF";
+    %tmp.30 = newc %tmp.33 (%tmp.34, %tmp.35, %tmp.36, %tmp.37, %tmp.38);
+    %tmp.39 = dup %tmp.29;
+    %tmp.40 = aputv %tmp.39 2 %tmp.30;
+    putv self :tuneArr %tmp.40;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_22_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 12 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_stmt:
+    %tmp.42 = lgetv %item;
+    %tmp.44 = const :M22;
+    %tmp.45 = eq %tmp.42 %tmp.44;
+    bf %tmp.45 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 14 8 ]
+    %tmp.46 = 1;
+    putv self :keyIdx %tmp.46;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 15 8 ]
+    %tmp.47 = newa Array<ABCtune> 1;
+    %tmp.51 = getv ? :ABCtune;
+    %tmp.52 = "Helium Disciples";
+    %tmp.53 = "4/4";
+    %tmp.54 = "1/8";
+    %tmp.55 = "Bb";
+    %tmp.56 = "BA|B2FD B,DFD|EB,EF G2FE|";
+    %tmp.48 = newc %tmp.51 (%tmp.52, %tmp.53, %tmp.54, %tmp.55, %tmp.56);
+    %tmp.57 = dup %tmp.47;
+    %tmp.58 = aputv %tmp.57 0 %tmp.48;
+    putv self :tuneArr %tmp.58;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 18 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_stmt:
+    %tmp.60 = lgetv %item;
+    %tmp.62 = const :m11;
+    %tmp.63 = eq %tmp.60 %tmp.62;
+    bf %tmp.63 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 20 8 ]
+    %tmp.64 = 2;
+    putv self :keyIdx %tmp.64;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 21 8 ]
+    %tmp.65 = newa Array<ABCtune> 1;
+    %tmp.69 = getv ? :ABCtune;
+    %tmp.70 = "Sinfully Delicious";
+    %tmp.71 = "4/4";
+    %tmp.72 = "1/8";
+    %tmp.73 = "Dm";
+    %tmp.74 = "|D2 D/D/D DFAF|G2GE CDAC|";
+    %tmp.66 = newc %tmp.69 (%tmp.70, %tmp.71, %tmp.72, %tmp.73, %tmp.74);
+    %tmp.75 = dup %tmp.65;
+    %tmp.76 = aputv %tmp.75 0 %tmp.66;
+    putv self :tuneArr %tmp.76;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 24 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_stmt:
+    %tmp.78 = lgetv %item;
+    %tmp.80 = const :M11;
+    %tmp.81 = eq %tmp.78 %tmp.80;
+    bf %tmp.81 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_29_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 26 8 ]
+    %tmp.82 = 3;
+    putv self :keyIdx %tmp.82;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 27 8 ]
+    %tmp.83 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.83;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_29_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 29 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_stmt:
+    %tmp.85 = lgetv %item;
+    %tmp.87 = const :m0;
+    %tmp.88 = eq %tmp.85 %tmp.87;
+    bf %tmp.88 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 31 8 ]
+    %tmp.89 = 4;
+    putv self :keyIdx %tmp.89;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 32 8 ]
+    %tmp.90 = newa Array<ABCtune> 4;
+    %tmp.94 = getv ? :ABCtune;
+    %tmp.95 = "Brenda Stubbert's";
+    %tmp.96 = "4/4";
+    %tmp.97 = "1/8";
+    %tmp.98 = "Am";
+    %tmp.99 = "|A/A/A BA GAAB|A/A/A BA edde|";
+    %tmp.91 = newc %tmp.94 (%tmp.95, %tmp.96, %tmp.97, %tmp.98, %tmp.99);
+    %tmp.100 = dup %tmp.90;
+    %tmp.101 = aputv %tmp.100 0 %tmp.91;
+    %tmp.105 = getv ? :ABCtune;
+    %tmp.106 = "Knockdhu";
+    %tmp.107 = "4/4";
+    %tmp.108 = "1/8";
+    %tmp.109 = "Am";
+    %tmp.110 = "|:A,2 ED CA,A,G,|A,CEG A2 E^F|";
+    %tmp.102 = newc %tmp.105 (%tmp.106, %tmp.107, %tmp.108, %tmp.109, %tmp.110);
+    %tmp.111 = dup %tmp.101;
+    %tmp.112 = aputv %tmp.111 1 %tmp.102;
+    %tmp.116 = getv ? :ABCtune;
+    %tmp.117 = "Tam Lin Reel";
+    %tmp.118 = "4/4";
+    %tmp.119 = "1/8";
+    %tmp.120 = "Am";
+    %tmp.121 = "|E2AE cEAE|F2AF cFAF|";
+    %tmp.113 = newc %tmp.116 (%tmp.117, %tmp.118, %tmp.119, %tmp.120, %tmp.121);
+    %tmp.122 = dup %tmp.112;
+    %tmp.123 = aputv %tmp.122 2 %tmp.113;
+    %tmp.127 = getv ? :ABCtune;
+    %tmp.128 = "Tongadale Reel";
+    %tmp.129 = "4/4";
+    %tmp.130 = "1/8";
+    %tmp.131 = "Am";
+    %tmp.132 = "AB|cBcB AEAB|cBcB AFAc|";
+    %tmp.124 = newc %tmp.127 (%tmp.128, %tmp.129, %tmp.130, %tmp.131, %tmp.132);
+    %tmp.133 = dup %tmp.123;
+    %tmp.134 = aputv %tmp.133 3 %tmp.124;
+    putv self :tuneArr %tmp.134;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 38 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_stmt:
+    %tmp.136 = lgetv %item;
+    %tmp.138 = const :M0;
+    %tmp.139 = eq %tmp.136 %tmp.138;
+    bf %tmp.139 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 40 8 ]
+    %tmp.140 = 5;
+    putv self :keyIdx %tmp.140;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 41 8 ]
+    %tmp.141 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.141;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 43 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_stmt:
+    %tmp.143 = lgetv %item;
+    %tmp.145 = const :m1;
+    %tmp.146 = eq %tmp.143 %tmp.145;
+    bf %tmp.146 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 45 8 ]
+    %tmp.147 = 6;
+    putv self :keyIdx %tmp.147;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 46 8 ]
+    %tmp.148 = newa Array<ABCtune> 4;
+    %tmp.152 = getv ? :ABCtune;
+    %tmp.153 = "Foul Weather Call";
+    %tmp.154 = "4/4";
+    %tmp.155 = "1/8";
+    %tmp.156 = "Em";
+    %tmp.157 = " ef|gfed e2a2|gfed dcBA|";
+    %tmp.149 = newc %tmp.152 (%tmp.153, %tmp.154, %tmp.155, %tmp.156, %tmp.157);
+    %tmp.158 = dup %tmp.148;
+    %tmp.159 = aputv %tmp.158 0 %tmp.149;
+    %tmp.163 = getv ? :ABCtune;
+    %tmp.164 = "Cooley's Reel";
+    %tmp.165 = "4/4";
+    %tmp.166 = "1/8";
+    %tmp.167 = "Em";
+    %tmp.168 = "GF|EBBA B2EB|B2AB DBAG|";
+    %tmp.160 = newc %tmp.163 (%tmp.164, %tmp.165, %tmp.166, %tmp.167, %tmp.168);
+    %tmp.169 = dup %tmp.159;
+    %tmp.170 = aputv %tmp.169 1 %tmp.160;
+    %tmp.174 = getv ? :ABCtune;
+    %tmp.175 = "St. Andrew's Flight";
+    %tmp.176 = "4/4";
+    %tmp.177 = "1/8";
+    %tmp.178 = "Em";
+    %tmp.179 = "|B2BA BdAF|EFED E4|";
+    %tmp.171 = newc %tmp.174 (%tmp.175, %tmp.176, %tmp.177, %tmp.178, %tmp.179);
+    %tmp.180 = dup %tmp.170;
+    %tmp.181 = aputv %tmp.180 2 %tmp.171;
+    %tmp.185 = getv ? :ABCtune;
+    %tmp.186 = "Wizard's Walk";
+    %tmp.187 = "4/4";
+    %tmp.188 = "1/8";
+    %tmp.189 = "Em";
+    %tmp.190 = "B2|e2dc BAGF|GAFG E2B2|";
+    %tmp.182 = newc %tmp.185 (%tmp.186, %tmp.187, %tmp.188, %tmp.189, %tmp.190);
+    %tmp.191 = dup %tmp.181;
+    %tmp.192 = aputv %tmp.191 3 %tmp.182;
+    putv self :tuneArr %tmp.192;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 52 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_stmt:
+    %tmp.194 = lgetv %item;
+    %tmp.196 = const :M1;
+    %tmp.197 = eq %tmp.194 %tmp.196;
+    bf %tmp.197 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 54 8 ]
+    %tmp.198 = 7;
+    putv self :keyIdx %tmp.198;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 55 8 ]
+    %tmp.199 = newa Array<ABCtune> 5;
+    %tmp.203 = getv ? :ABCtune;
+    %tmp.204 = "McMahon's";
+    %tmp.205 = "4/4";
+    %tmp.206 = "1/8";
+    %tmp.207 = "G";
+    %tmp.208 = "|G3D EDB,D|GFGB d2Bd|";
+    %tmp.200 = newc %tmp.203 (%tmp.204, %tmp.205, %tmp.206, %tmp.207, %tmp.208);
+    %tmp.209 = dup %tmp.199;
+    %tmp.210 = aputv %tmp.209 0 %tmp.200;
+    %tmp.214 = getv ? :ABCtune;
+    %tmp.215 = "The Road to Rio";
+    %tmp.216 = "4/4";
+    %tmp.217 = "1/8";
+    %tmp.218 = "G";
+    %tmp.219 = "GE|DEGA BABd|egg2 agef|";
+    %tmp.211 = newc %tmp.214 (%tmp.215, %tmp.216, %tmp.217, %tmp.218, %tmp.219);
+    %tmp.220 = dup %tmp.210;
+    %tmp.221 = aputv %tmp.220 1 %tmp.211;
+    %tmp.225 = getv ? :ABCtune;
+    %tmp.226 = "Spootiskerry";
+    %tmp.227 = "4/4";
+    %tmp.228 = "1/8";
+    %tmp.229 = "G";
+    %tmp.230 = "DE|G2DE GDEG|DEGA B2AB|";
+    %tmp.222 = newc %tmp.225 (%tmp.226, %tmp.227, %tmp.228, %tmp.229, %tmp.230);
+    %tmp.231 = dup %tmp.221;
+    %tmp.232 = aputv %tmp.231 2 %tmp.222;
+    %tmp.236 = getv ? :ABCtune;
+    %tmp.237 = "Far frae Hame";
+    %tmp.238 = "4/4";
+    %tmp.239 = "1/8";
+    %tmp.240 = "G";
+    %tmp.241 = "DE|GEDE G2GA|B2BA Bcd2|";
+    %tmp.233 = newc %tmp.236 (%tmp.237, %tmp.238, %tmp.239, %tmp.240, %tmp.241);
+    %tmp.242 = dup %tmp.232;
+    %tmp.243 = aputv %tmp.242 3 %tmp.233;
+    %tmp.247 = getv ? :ABCtune;
+    %tmp.248 = "42 Beech Avenue";
+    %tmp.249 = "4/4";
+    %tmp.250 = "1/8";
+    %tmp.251 = "G";
+    %tmp.252 = "|Gzdz dBd2|ezde eg g/g/g|";
+    %tmp.244 = newc %tmp.247 (%tmp.248, %tmp.249, %tmp.250, %tmp.251, %tmp.252);
+    %tmp.253 = dup %tmp.243;
+    %tmp.254 = aputv %tmp.253 4 %tmp.244;
+    putv self :tuneArr %tmp.254;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 62 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_stmt:
+    %tmp.256 = lgetv %item;
+    %tmp.258 = const :m2;
+    %tmp.259 = eq %tmp.256 %tmp.258;
+    bf %tmp.259 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 64 8 ]
+    %tmp.260 = 8;
+    putv self :keyIdx %tmp.260;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 65 8 ]
+    %tmp.261 = newa Array<ABCtune> 4;
+    %tmp.265 = getv ? :ABCtune;
+    %tmp.266 = "Box Club Reel";
+    %tmp.267 = "4/4";
+    %tmp.268 = "1/8";
+    %tmp.269 = "Bm";
+    %tmp.270 = "|:fedf edBA|BdAB- BdBA|";
+    %tmp.262 = newc %tmp.265 (%tmp.266, %tmp.267, %tmp.268, %tmp.269, %tmp.270);
+    %tmp.271 = dup %tmp.261;
+    %tmp.272 = aputv %tmp.271 0 %tmp.262;
+    %tmp.276 = getv ? :ABCtune;
+    %tmp.277 = "Maggie's Pancakes";
+    %tmp.278 = "4/4";
+    %tmp.279 = "1/8";
+    %tmp.280 = "Bm";
+    %tmp.281 = "|fB B/B/B fgfe|dB B/B/B GBdB|";
+    %tmp.273 = newc %tmp.276 (%tmp.277, %tmp.278, %tmp.279, %tmp.280, %tmp.281);
+    %tmp.282 = dup %tmp.272;
+    %tmp.283 = aputv %tmp.282 1 %tmp.273;
+    %tmp.287 = getv ? :ABCtune;
+    %tmp.288 = "The Otter's Holt";
+    %tmp.289 = "4/4";
+    %tmp.290 = "1/8";
+    %tmp.291 = "Bm";
+    %tmp.292 = "|fBBA FEFB|AFEF ABde|";
+    %tmp.284 = newc %tmp.287 (%tmp.288, %tmp.289, %tmp.290, %tmp.291, %tmp.292);
+    %tmp.293 = dup %tmp.283;
+    %tmp.294 = aputv %tmp.293 2 %tmp.284;
+    %tmp.298 = getv ? :ABCtune;
+    %tmp.299 = "Superfly";
+    %tmp.300 = "4/4";
+    %tmp.301 = "1/8";
+    %tmp.302 = "Bm";
+    %tmp.303 = "|Bff2 gfeg|f3g fedf|";
+    %tmp.295 = newc %tmp.298 (%tmp.299, %tmp.300, %tmp.301, %tmp.302, %tmp.303);
+    %tmp.304 = dup %tmp.294;
+    %tmp.305 = aputv %tmp.304 3 %tmp.295;
+    putv self :tuneArr %tmp.305;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 71 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_stmt:
+    %tmp.307 = lgetv %item;
+    %tmp.309 = const :M2;
+    %tmp.310 = eq %tmp.307 %tmp.309;
+    bf %tmp.310 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 73 8 ]
+    %tmp.311 = 9;
+    putv self :keyIdx %tmp.311;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 74 8 ]
+    %tmp.312 = newa Array<ABCtune> 15;
+    %tmp.316 = getv ? :ABCtune;
+    %tmp.317 = "Pigen i Gult";
+    %tmp.318 = "4/4";
+    %tmp.319 = "1/8";
+    %tmp.320 = "D";
+    %tmp.321 = "|A,2DF A2cc|d2fe dcBA|";
+    %tmp.313 = newc %tmp.316 (%tmp.317, %tmp.318, %tmp.319, %tmp.320, %tmp.321);
+    %tmp.322 = dup %tmp.312;
+    %tmp.323 = aputv %tmp.322 0 %tmp.313;
+    %tmp.327 = getv ? :ABCtune;
+    %tmp.328 = "Skirmish";
+    %tmp.329 = "4/4";
+    %tmp.330 = "1/8";
+    %tmp.331 = "D";
+    %tmp.332 = " de|f4 edce|d2fd ABAG";
+    %tmp.324 = newc %tmp.327 (%tmp.328, %tmp.329, %tmp.330, %tmp.331, %tmp.332);
+    %tmp.333 = dup %tmp.323;
+    %tmp.334 = aputv %tmp.333 1 %tmp.324;
+    %tmp.338 = getv ? :ABCtune;
+    %tmp.339 = "Lass o' Paties Mill";
+    %tmp.340 = "4/4";
+    %tmp.341 = "1/8";
+    %tmp.342 = "D";
+    %tmp.343 = "A2|GFED F2A2|d3e f2A2";
+    %tmp.335 = newc %tmp.338 (%tmp.339, %tmp.340, %tmp.341, %tmp.342, %tmp.343);
+    %tmp.344 = dup %tmp.334;
+    %tmp.345 = aputv %tmp.344 2 %tmp.335;
+    %tmp.349 = getv ? :ABCtune;
+    %tmp.350 = "Soldier's Joy";
+    %tmp.351 = "4/4";
+    %tmp.352 = "1/8";
+    %tmp.353 = "D";
+    %tmp.354 = "FG|AFDF AFDF|A2d2 d2cB|";
+    %tmp.346 = newc %tmp.349 (%tmp.350, %tmp.351, %tmp.352, %tmp.353, %tmp.354);
+    %tmp.355 = dup %tmp.345;
+    %tmp.356 = aputv %tmp.355 3 %tmp.346;
+    %tmp.360 = getv ? :ABCtune;
+    %tmp.361 = "Staten Island";
+    %tmp.362 = "4/4";
+    %tmp.363 = "1/8";
+    %tmp.364 = "D";
+    %tmp.365 = "A2|FDFG A2A2|dfed dcBA|";
+    %tmp.357 = newc %tmp.360 (%tmp.361, %tmp.362, %tmp.363, %tmp.364, %tmp.365);
+    %tmp.366 = dup %tmp.356;
+    %tmp.367 = aputv %tmp.366 4 %tmp.357;
+    %tmp.371 = getv ? :ABCtune;
+    %tmp.372 = "Fairy Dance";
+    %tmp.373 = "4/4";
+    %tmp.374 = "1/8";
+    %tmp.375 = "D";
+    %tmp.376 = "de|f2fd f2fd|f2fd cdeg|";
+    %tmp.368 = newc %tmp.371 (%tmp.372, %tmp.373, %tmp.374, %tmp.375, %tmp.376);
+    %tmp.377 = dup %tmp.367;
+    %tmp.378 = aputv %tmp.377 5 %tmp.368;
+    %tmp.382 = getv ? :ABCtune;
+    %tmp.383 = "MacLeod's Farewell";
+    %tmp.384 = "4/4";
+    %tmp.385 = "1/8";
+    %tmp.386 = "D";
+    %tmp.387 = "DE|F2BF AFEF|D2DE FABD|";
+    %tmp.379 = newc %tmp.382 (%tmp.383, %tmp.384, %tmp.385, %tmp.386, %tmp.387);
+    %tmp.388 = dup %tmp.378;
+    %tmp.389 = aputv %tmp.388 6 %tmp.379;
+    %tmp.393 = getv ? :ABCtune;
+    %tmp.394 = "Willafjord";
+    %tmp.395 = "4/4";
+    %tmp.396 = "1/8";
+    %tmp.397 = "D";
+    %tmp.398 = " B2|A2FA- ADFA|B2GB- BDGB|";
+    %tmp.390 = newc %tmp.393 (%tmp.394, %tmp.395, %tmp.396, %tmp.397, %tmp.398);
+    %tmp.399 = dup %tmp.389;
+    %tmp.400 = aputv %tmp.399 7 %tmp.390;
+    %tmp.404 = getv ? :ABCtune;
+    %tmp.405 = "St Anne's Reel";
+    %tmp.406 = "4/4";
+    %tmp.407 = "1/8";
+    %tmp.408 = "D";
+    %tmp.409 = "de|fedc edcB|A2FA DAFA|";
+    %tmp.401 = newc %tmp.404 (%tmp.405, %tmp.406, %tmp.407, %tmp.408, %tmp.409);
+    %tmp.410 = dup %tmp.400;
+    %tmp.411 = aputv %tmp.410 8 %tmp.401;
+    %tmp.415 = getv ? :ABCtune;
+    %tmp.416 = "Sophie's Dancing Feet";
+    %tmp.417 = "4/4";
+    %tmp.418 = "1/8";
+    %tmp.419 = "D";
+    %tmp.420 = "|FGAF GABG|FAdf afdf|";
+    %tmp.412 = newc %tmp.415 (%tmp.416, %tmp.417, %tmp.418, %tmp.419, %tmp.420);
+    %tmp.421 = dup %tmp.411;
+    %tmp.422 = aputv %tmp.421 9 %tmp.412;
+    %tmp.426 = getv ? :ABCtune;
+    %tmp.427 = "Union Street Session";
+    %tmp.428 = "4/4";
+    %tmp.429 = "1/8";
+    %tmp.430 = "D";
+    %tmp.431 = "|d2AG F2DF|EA, A,/A,/A, GFED|";
+    %tmp.423 = newc %tmp.426 (%tmp.427, %tmp.428, %tmp.429, %tmp.430, %tmp.431);
+    %tmp.432 = dup %tmp.422;
+    %tmp.433 = aputv %tmp.432 10 %tmp.423;
+    %tmp.437 = getv ? :ABCtune;
+    %tmp.438 = "John Ryan's Polka";
+    %tmp.439 = "2/4";
+    %tmp.440 = "1/8";
+    %tmp.441 = "D";
+    %tmp.442 = "|dd B/c/d/B/|AF AF|";
+    %tmp.434 = newc %tmp.437 (%tmp.438, %tmp.439, %tmp.440, %tmp.441, %tmp.442);
+    %tmp.443 = dup %tmp.433;
+    %tmp.444 = aputv %tmp.443 11 %tmp.434;
+    %tmp.448 = getv ? :ABCtune;
+    %tmp.449 = "Stony Brawl";
+    %tmp.450 = "4/4";
+    %tmp.451 = "1/8";
+    %tmp.452 = "AMix";
+    %tmp.453 = "|e3d c2A2|Bcdc B2A2|";
+    %tmp.445 = newc %tmp.448 (%tmp.449, %tmp.450, %tmp.451, %tmp.452, %tmp.453);
+    %tmp.454 = dup %tmp.444;
+    %tmp.455 = aputv %tmp.454 12 %tmp.445;
+    %tmp.459 = getv ? :ABCtune;
+    %tmp.460 = "Jock Broon's 70th";
+    %tmp.461 = "4/4";
+    %tmp.462 = "1/8";
+    %tmp.463 = "AMix";
+    %tmp.464 = "|:e3e efed|cA A/A/A EAce|";
+    %tmp.456 = newc %tmp.459 (%tmp.460, %tmp.461, %tmp.462, %tmp.463, %tmp.464);
+    %tmp.465 = dup %tmp.455;
+    %tmp.466 = aputv %tmp.465 13 %tmp.456;
+    %tmp.470 = getv ? :ABCtune;
+    %tmp.471 = "The Amorous Lover";
+    %tmp.472 = "4/4";
+    %tmp.473 = "1/8";
+    %tmp.474 = "AMix";
+    %tmp.475 = "|A2cd cAcd|AccA B2BG|";
+    %tmp.467 = newc %tmp.470 (%tmp.471, %tmp.472, %tmp.473, %tmp.474, %tmp.475);
+    %tmp.476 = dup %tmp.466;
+    %tmp.477 = aputv %tmp.476 14 %tmp.467;
+    putv self :tuneArr %tmp.477;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 91 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_stmt:
+    %tmp.479 = lgetv %item;
+    %tmp.481 = const :m3;
+    %tmp.482 = eq %tmp.479 %tmp.481;
+    bf %tmp.482 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 93 8 ]
+    %tmp.483 = 10;
+    putv self :keyIdx %tmp.483;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 94 8 ]
+    %tmp.484 = newa Array<ABCtune> 1;
+    %tmp.488 = getv ? :ABCtune;
+    %tmp.489 = "I Think It's Thursday";
+    %tmp.490 = "4/4";
+    %tmp.491 = "1/8";
+    %tmp.492 = "F#m";
+    %tmp.493 = "|AFFE F2EF|ABBA B2cB|";
+    %tmp.485 = newc %tmp.488 (%tmp.489, %tmp.490, %tmp.491, %tmp.492, %tmp.493);
+    %tmp.494 = dup %tmp.484;
+    %tmp.495 = aputv %tmp.494 0 %tmp.485;
+    putv self :tuneArr %tmp.495;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 97 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_stmt:
+    %tmp.497 = lgetv %item;
+    %tmp.499 = const :M3;
+    %tmp.500 = eq %tmp.497 %tmp.499;
+    bf %tmp.500 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 99 8 ]
+    %tmp.501 = 11;
+    putv self :keyIdx %tmp.501;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 100 8 ]
+    %tmp.502 = newa Array<ABCtune> 14;
+    %tmp.506 = getv ? :ABCtune;
+    %tmp.507 = "Siobhán O'Donnell's";
+    %tmp.508 = "4/4";
+    %tmp.509 = "1/8";
+    %tmp.510 = "A";
+    %tmp.511 = "|ABce a2ba|f3a fece|";
+    %tmp.503 = newc %tmp.506 (%tmp.507, %tmp.508, %tmp.509, %tmp.510, %tmp.511);
+    %tmp.512 = dup %tmp.502;
+    %tmp.513 = aputv %tmp.512 0 %tmp.503;
+    %tmp.517 = getv ? :ABCtune;
+    %tmp.518 = "The De'il Amang the Tailors";
+    %tmp.519 = "4/4";
+    %tmp.520 = "1/8";
+    %tmp.521 = "A";
+    %tmp.522 = " g2|a2eg a2eg|a2ea fedc|";
+    %tmp.514 = newc %tmp.517 (%tmp.518, %tmp.519, %tmp.520, %tmp.521, %tmp.522);
+    %tmp.523 = dup %tmp.513;
+    %tmp.524 = aputv %tmp.523 1 %tmp.514;
+    %tmp.528 = getv ? :ABCtune;
+    %tmp.529 = "Mrs McLeod";
+    %tmp.530 = "4/4";
+    %tmp.531 = "1/8";
+    %tmp.532 = "A";
+    %tmp.533 = " cB|A2a2 fefa|c2cB c2cB|";
+    %tmp.525 = newc %tmp.528 (%tmp.529, %tmp.530, %tmp.531, %tmp.532, %tmp.533);
+    %tmp.534 = dup %tmp.524;
+    %tmp.535 = aputv %tmp.534 2 %tmp.525;
+    %tmp.539 = getv ? :ABCtune;
+    %tmp.540 = "High Road to Linton";
+    %tmp.541 = "4/4";
+    %tmp.542 = "1/8";
+    %tmp.543 = "A";
+    %tmp.544 = "|ceef a2ae|f2fe a2ae|";
+    %tmp.536 = newc %tmp.539 (%tmp.540, %tmp.541, %tmp.542, %tmp.543, %tmp.544);
+    %tmp.545 = dup %tmp.535;
+    %tmp.546 = aputv %tmp.545 3 %tmp.536;
+    %tmp.550 = getv ? :ABCtune;
+    %tmp.551 = "Tour de Harris";
+    %tmp.552 = "4/4";
+    %tmp.553 = "1/8";
+    %tmp.554 = "A";
+    %tmp.555 = "|BcAc Bcec|BcAc BAFE|";
+    %tmp.547 = newc %tmp.550 (%tmp.551, %tmp.552, %tmp.553, %tmp.554, %tmp.555);
+    %tmp.556 = dup %tmp.546;
+    %tmp.557 = aputv %tmp.556 4 %tmp.547;
+    %tmp.561 = getv ? :ABCtune;
+    %tmp.562 = "The Shetland Molecule";
+    %tmp.563 = "4/4";
+    %tmp.564 = "1/8";
+    %tmp.565 = "A";
+    %tmp.566 = "AB|cAFA E2AB|ce e/e/e fecB|";
+    %tmp.558 = newc %tmp.561 (%tmp.562, %tmp.563, %tmp.564, %tmp.565, %tmp.566);
+    %tmp.567 = dup %tmp.557;
+    %tmp.568 = aputv %tmp.567 5 %tmp.558;
+    %tmp.572 = getv ? :ABCtune;
+    %tmp.573 = "The Reconciliation";
+    %tmp.574 = "4/4";
+    %tmp.575 = "1/8";
+    %tmp.576 = "A";
+    %tmp.577 = "|A2 c/B/A eAfA|eAfA ecBc|";
+    %tmp.569 = newc %tmp.572 (%tmp.573, %tmp.574, %tmp.575, %tmp.576, %tmp.577);
+    %tmp.578 = dup %tmp.568;
+    %tmp.579 = aputv %tmp.578 6 %tmp.569;
+    %tmp.583 = getv ? :ABCtune;
+    %tmp.584 = "Cape Breton Fiddlers' Welcome...";
+    %tmp.585 = "4/4";
+    %tmp.586 = "1/8";
+    %tmp.587 = "A";
+    %tmp.588 = "|AFEF ECB,C|A,B,CE FECE|";
+    %tmp.580 = newc %tmp.583 (%tmp.584, %tmp.585, %tmp.586, %tmp.587, %tmp.588);
+    %tmp.589 = dup %tmp.579;
+    %tmp.590 = aputv %tmp.589 7 %tmp.580;
+    %tmp.594 = getv ? :ABCtune;
+    %tmp.595 = "Untitled March";
+    %tmp.596 = "4/4";
+    %tmp.597 = "1/8";
+    %tmp.598 = "A";
+    %tmp.599 = " e2|c3B A2c2|BcBA F2AF";
+    %tmp.591 = newc %tmp.594 (%tmp.595, %tmp.596, %tmp.597, %tmp.598, %tmp.599);
+    %tmp.600 = dup %tmp.590;
+    %tmp.601 = aputv %tmp.600 8 %tmp.591;
+    %tmp.605 = getv ? :ABCtune;
+    %tmp.606 = "Tartan Bonnets";
+    %tmp.607 = "4/4";
+    %tmp.608 = "1/8";
+    %tmp.609 = "A";
+    %tmp.610 = "|A3B c2e2|dcde f2g2|";
+    %tmp.602 = newc %tmp.605 (%tmp.606, %tmp.607, %tmp.608, %tmp.609, %tmp.610);
+    %tmp.611 = dup %tmp.601;
+    %tmp.612 = aputv %tmp.611 9 %tmp.602;
+    %tmp.616 = getv ? :ABCtune;
+    %tmp.617 = "Prince of Wales";
+    %tmp.618 = "4/4";
+    %tmp.619 = "1/8";
+    %tmp.620 = "A";
+    %tmp.621 = "|:c2 BA A3B|ceeA fece|";
+    %tmp.613 = newc %tmp.616 (%tmp.617, %tmp.618, %tmp.619, %tmp.620, %tmp.621);
+    %tmp.622 = dup %tmp.612;
+    %tmp.623 = aputv %tmp.622 10 %tmp.613;
+    %tmp.627 = getv ? :ABCtune;
+    %tmp.628 = "Frank's";
+    %tmp.629 = "4/4";
+    %tmp.630 = "1/8";
+    %tmp.631 = "A";
+    %tmp.632 = "|:AcBA F2 AF|EFAB cABc";
+    %tmp.624 = newc %tmp.627 (%tmp.628, %tmp.629, %tmp.630, %tmp.631, %tmp.632);
+    %tmp.633 = dup %tmp.623;
+    %tmp.634 = aputv %tmp.633 11 %tmp.624;
+    %tmp.638 = getv ? :ABCtune;
+    %tmp.639 = "The Clumsy Lover";
+    %tmp.640 = "4/4";
+    %tmp.641 = "1/8";
+    %tmp.642 = "A";
+    %tmp.643 = "|ce e/e/e fedc|df f/f/f =gfed|";
+    %tmp.635 = newc %tmp.638 (%tmp.639, %tmp.640, %tmp.641, %tmp.642, %tmp.643);
+    %tmp.644 = dup %tmp.634;
+    %tmp.645 = aputv %tmp.644 12 %tmp.635;
+    %tmp.649 = getv ? :ABCtune;
+    %tmp.650 = "The Road to Errogie";
+    %tmp.651 = "4/4";
+    %tmp.652 = "1/8";
+    %tmp.653 = "A";
+    %tmp.654 = "|EA A/A/A BABc|eA A/A/A Bcec|";
+    %tmp.646 = newc %tmp.649 (%tmp.650, %tmp.651, %tmp.652, %tmp.653, %tmp.654);
+    %tmp.655 = dup %tmp.645;
+    %tmp.656 = aputv %tmp.655 13 %tmp.646;
+    putv self :tuneArr %tmp.656;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 116 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_stmt:
+    %tmp.658 = lgetv %item;
+    %tmp.660 = const :m4;
+    %tmp.661 = eq %tmp.658 %tmp.660;
+    bf %tmp.661 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 118 8 ]
+    %tmp.662 = 12;
+    putv self :keyIdx %tmp.662;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 119 8 ]
+    %tmp.663 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.663;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 121 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_stmt:
+    %tmp.665 = lgetv %item;
+    %tmp.667 = const :M4;
+    %tmp.668 = eq %tmp.665 %tmp.667;
+    bf %tmp.668 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 123 8 ]
+    %tmp.669 = 13;
+    putv self :keyIdx %tmp.669;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 124 8 ]
+    %tmp.670 = newa Array<ABCtune> 2;
+    %tmp.674 = getv ? :ABCtune;
+    %tmp.675 = "Hull's Reel";
+    %tmp.676 = "4/4";
+    %tmp.677 = "1/8";
+    %tmp.678 = "E";
+    %tmp.679 = "|BEEc B2Bc|BEEB cBBce|";
+    %tmp.671 = newc %tmp.674 (%tmp.675, %tmp.676, %tmp.677, %tmp.678, %tmp.679);
+    %tmp.680 = dup %tmp.670;
+    %tmp.681 = aputv %tmp.680 0 %tmp.671;
+    %tmp.685 = getv ? :ABCtune;
+    %tmp.686 = "MacArthur's Road";
+    %tmp.687 = "4/4";
+    %tmp.688 = "1/8";
+    %tmp.689 = "E";
+    %tmp.690 = "|BG G/G/G Bcef|g/g/g ge fece|";
+    %tmp.682 = newc %tmp.685 (%tmp.686, %tmp.687, %tmp.688, %tmp.689, %tmp.690);
+    %tmp.691 = dup %tmp.681;
+    %tmp.692 = aputv %tmp.691 1 %tmp.682;
+    putv self :tuneArr %tmp.692;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 128 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_stmt:
+    %tmp.694 = lgetv %item;
+    %tmp.696 = const :m5;
+    %tmp.697 = eq %tmp.694 %tmp.696;
+    bf %tmp.697 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 130 8 ]
+    %tmp.698 = 14;
+    putv self :keyIdx %tmp.698;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 131 8 ]
+    %tmp.699 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.699;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 133 11 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_11_if_stmt:
+    %tmp.701 = lgetv %item;
+    %tmp.703 = const :M5;
+    %tmp.704 = eq %tmp.701 %tmp.703;
+    bf %tmp.704 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_11_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_28_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 135 8 ]
+    %tmp.705 = 15;
+    putv self :keyIdx %tmp.705;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 136 8 ]
+    %tmp.706 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.706;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_28_stop:
+    goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_11_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_133_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_128_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_121_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_116_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_97_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_91_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_71_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_62_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_52_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_43_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_38_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_29_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_24_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_18_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_12_11_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_4_4_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc" 140 4 ]
+    %tmp.708 = getv ? :tuneArr;
+    %tmp.709 = getv function %tmp.708 :size;
+    %tmp.710 = invoke %tmp.708 %tmp.709();
+    putv self :ArrSize %tmp.710;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_tunes_getReelArray_mc_3_46_stop:
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\tunes\getReelArray.mc"; @line = 1; ]
+<init> {
+}

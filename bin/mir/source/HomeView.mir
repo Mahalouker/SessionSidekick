@@ -1,0 +1,60 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 1; ]
+using Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 2; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 4; ]
+class HomeView extends WatchUi.View{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 5; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_5_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc" 6 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_5_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 10; ]
+    function onLayout(dc) {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_10_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc" 11 8 ]
+        %tmp.1 = lgetv %dc;
+        %tmp.2 = getv function %tmp.1 :drawBitmap;
+        %tmp.3 = 100;
+        %tmp.4 = 100;
+        %tmp.5 = getm $.Toybox.WatchUi;
+        %tmp.6 = getv function %tmp.5 :loadResource;
+        %tmp.8 = getv ? :Rez;
+        %tmp.9 = getv %tmp.8 :Drawables;
+        %tmp.10 = getv %tmp.9 :HomeBackground;
+        %tmp.11 = invoke %tmp.5 %tmp.6(%tmp.10);
+        %tmp.12 = as %tmp.11 Graphics.BitmapType;
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4, %tmp.12);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_10_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 15; ]
+    function onShow() {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 19; ]
+    function onUpdate(dc) {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_19_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc" 20 8 ]
+        %tmp.2 = getv ? :View;
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.5 = lgetv %dc;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_HomeView_mc_19_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 24; ]
+    function onHide() {
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\HomeView.mc"; @line = 1; ]
+<init> {
+}

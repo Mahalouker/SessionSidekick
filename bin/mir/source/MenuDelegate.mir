@@ -1,0 +1,195 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 2; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 3; ]
+import Toybox.Math;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 4; ]
+using Toybox.System;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 6; @position = 4; ]
+var viewTune as ABCtune;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 7; @position = 4; ]
+var tuneArr as Array<ABCtune>;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 8; @position = 4; ]
+var ArrSize as Number = 0;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 9; @position = 4; ]
+var tuneIdx as Number = 0;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 10; @position = 4; ]
+var keySymbols as Array<Symbol>;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 13; @position = 4; ]
+var keyIdx as Number = 0;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 15; ]
+class MenuDelegate extends WatchUi.MenuInputDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 15; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 15; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 17; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_17_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 18 8 ]
+        %tmp.2 = getv ? :MenuInputDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_17_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 21; ]
+    function onMenuItem(item) {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_21_30_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 23 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_stmt:
+        %tmp.2 = getv ? :tuneSymbol;
+        %tmp.4 = const :jig;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_32_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 24 12 ]
+        %tmp.6 = self;
+        %tmp.7 = getv function %tmp.6 :getJigArray;
+        %tmp.9 = lgetv %item;
+        invoke %tmp.6 %tmp.7(%tmp.9);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_32_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 25 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_stmt:
+        %tmp.11 = getv ? :tuneSymbol;
+        %tmp.13 = const :reel;
+        %tmp.14 = eq %tmp.11 %tmp.13;
+        bf %tmp.14 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_false;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_40_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 26 12 ]
+        %tmp.15 = self;
+        %tmp.16 = getv function %tmp.15 :getReelArray;
+        %tmp.18 = lgetv %item;
+        invoke %tmp.15 %tmp.16(%tmp.18);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_40_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_false:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 27 15 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_15_if_stmt:
+        %tmp.20 = getv ? :tuneSymbol;
+        %tmp.22 = const :other;
+        %tmp.23 = eq %tmp.20 %tmp.22;
+        bf %tmp.23 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_15_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_41_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 28 12 ]
+        %tmp.24 = self;
+        %tmp.25 = getv function %tmp.24 :getOtherArray;
+        %tmp.27 = lgetv %item;
+        invoke %tmp.24 %tmp.25(%tmp.27);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_41_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_15_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_27_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_25_15_if_end:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_23_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 32 8 ]
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_8_if_stmt:
+        %tmp.29 = getv ? :ArrSize;
+        %tmp.30 = 0;
+        %tmp.31 = eq %tmp.29 %tmp.30;
+        bf %tmp.31 @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_8_if_true:
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 33 12 ]
+        ret ?;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_26_stop:
+        goto @C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_8_if_end;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_32_8_if_end:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 35 8 ]
+        %tmp.32 = getm $.Toybox.Math;
+        %tmp.33 = getv function %tmp.32 :rand;
+        %tmp.34 = invoke %tmp.32 %tmp.33();
+        %tmp.36 = getv ? :ArrSize;
+        %tmp.37 = mod %tmp.34 %tmp.36;
+        putv self :tuneIdx %tmp.37;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 36 8 ]
+        %tmp.39 = getv ? :tuneArr;
+        %tmp.41 = getv ? :tuneIdx;
+        %tmp.42 = agetv %tmp.39 %tmp.41;
+        putv self :viewTune %tmp.42;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 37 8 ]
+        %tmp.43 = getm $.Toybox.WatchUi;
+        %tmp.44 = getv function %tmp.43 :pushView;
+        %tmp.48 = getv ? :TuneView;
+        %tmp.45 = newc %tmp.48 ();
+        %tmp.52 = getv ? :TuneDelegate;
+        %tmp.49 = newc %tmp.52 ();
+        %tmp.53 = getm $.Toybox.WatchUi;
+        %tmp.54 = getv %tmp.53 :SLIDE_IMMEDIATE;
+        invoke %tmp.43 %tmp.44(%tmp.45, %tmp.49, %tmp.54);
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_MenuDelegate_mc_21_30_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc"; @line = 1; ]
+<init> {
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 6 4 ]
+    %tmp.58 = getv ? :ABCtune;
+    %tmp.59 = "Test";
+    %tmp.60 = "4/4";
+    %tmp.61 = "1/8";
+    %tmp.62 = "D";
+    %tmp.63 = "|DDDD|";
+    %tmp.55 = newc %tmp.58 (%tmp.59, %tmp.60, %tmp.61, %tmp.62, %tmp.63);
+    putv self :viewTune %tmp.55;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 7 4 ]
+    %tmp.64 = newa Array<ABCtune> 0;
+    putv self :tuneArr %tmp.64;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\MenuDelegate.mc" 10 4 ]
+    %tmp.65 = newa Array<Symbol> 16;
+    %tmp.67 = const :m22;
+    %tmp.68 = dup %tmp.65;
+    %tmp.69 = aputv %tmp.68 0 %tmp.67;
+    %tmp.71 = const :M22;
+    %tmp.72 = dup %tmp.69;
+    %tmp.73 = aputv %tmp.72 1 %tmp.71;
+    %tmp.75 = const :m11;
+    %tmp.76 = dup %tmp.73;
+    %tmp.77 = aputv %tmp.76 2 %tmp.75;
+    %tmp.79 = const :M11;
+    %tmp.80 = dup %tmp.77;
+    %tmp.81 = aputv %tmp.80 3 %tmp.79;
+    %tmp.83 = const :m0;
+    %tmp.84 = dup %tmp.81;
+    %tmp.85 = aputv %tmp.84 4 %tmp.83;
+    %tmp.87 = const :M0;
+    %tmp.88 = dup %tmp.85;
+    %tmp.89 = aputv %tmp.88 5 %tmp.87;
+    %tmp.91 = const :m1;
+    %tmp.92 = dup %tmp.89;
+    %tmp.93 = aputv %tmp.92 6 %tmp.91;
+    %tmp.95 = const :M1;
+    %tmp.96 = dup %tmp.93;
+    %tmp.97 = aputv %tmp.96 7 %tmp.95;
+    %tmp.99 = const :m2;
+    %tmp.100 = dup %tmp.97;
+    %tmp.101 = aputv %tmp.100 8 %tmp.99;
+    %tmp.103 = const :M2;
+    %tmp.104 = dup %tmp.101;
+    %tmp.105 = aputv %tmp.104 9 %tmp.103;
+    %tmp.107 = const :m3;
+    %tmp.108 = dup %tmp.105;
+    %tmp.109 = aputv %tmp.108 10 %tmp.107;
+    %tmp.111 = const :M3;
+    %tmp.112 = dup %tmp.109;
+    %tmp.113 = aputv %tmp.112 11 %tmp.111;
+    %tmp.115 = const :m4;
+    %tmp.116 = dup %tmp.113;
+    %tmp.117 = aputv %tmp.116 12 %tmp.115;
+    %tmp.119 = const :M4;
+    %tmp.120 = dup %tmp.117;
+    %tmp.121 = aputv %tmp.120 13 %tmp.119;
+    %tmp.123 = const :m5;
+    %tmp.124 = dup %tmp.121;
+    %tmp.125 = aputv %tmp.124 14 %tmp.123;
+    %tmp.127 = const :M5;
+    %tmp.128 = dup %tmp.125;
+    %tmp.129 = aputv %tmp.128 15 %tmp.127;
+    putv self :keySymbols %tmp.129;
+}

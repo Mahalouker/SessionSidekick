@@ -1,0 +1,71 @@
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 1; ]
+using Toybox.WatchUi;
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 3; ]
+class TuneTypeMenu extends WatchUi.BehaviorDelegate{
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 4; ]
+    function initialize() as Void {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_4_26_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 5 8 ]
+        %tmp.2 = getv ? :BehaviorDelegate;
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_4_26_stop:
+    }
+    [ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 8; ]
+    function onMenu() {
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_start:
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 9 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_stop" ]
+        %menu.1 = local;
+        %tmp.3 = getm $.Toybox.WatchUi;
+        %tmp.4 = getv function ? %tmp.3 :Menu;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %menu.1 %tmp.1;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 10 8 ]
+        [ "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_start" "C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_stop" ]
+        %delegate.2 = local;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 11 8 ]
+        %tmp.5 = lgetv %menu.1;
+        %tmp.6 = getv function %tmp.5 :setTitle;
+        %tmp.7 = "My Menu";
+        invoke %tmp.5 %tmp.6(%tmp.7);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 12 8 ]
+        %tmp.8 = lgetv %menu.1;
+        %tmp.9 = getv function %tmp.8 :addItem;
+        %tmp.10 = "Item One";
+        %tmp.12 = const :one;
+        invoke %tmp.8 %tmp.9(%tmp.10, %tmp.12);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 13 8 ]
+        %tmp.13 = lgetv %menu.1;
+        %tmp.14 = getv function %tmp.13 :addItem;
+        %tmp.15 = "Item Two";
+        %tmp.17 = const :two;
+        invoke %tmp.13 %tmp.14(%tmp.15, %tmp.17);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 14 8 ]
+        %tmp.21 = getv ? :TuneTypeDelegate;
+        %tmp.18 = newc %tmp.21 ();
+        lputv %delegate.2 %tmp.18;
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 15 8 ]
+        %tmp.22 = getm $.Toybox.WatchUi;
+        %tmp.23 = getv function %tmp.22 :pushView;
+        %tmp.25 = lgetv %menu.1;
+        %tmp.27 = lgetv %delegate.2;
+        %tmp.28 = getm $.Toybox.WatchUi;
+        %tmp.29 = getv %tmp.28 :SLIDE_IMMEDIATE;
+        invoke %tmp.22 %tmp.23(%tmp.25, %tmp.27, %tmp.29);
+[ "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc" 16 8 ]
+        %tmp.30 = true;
+        ret %tmp.30;
+C_Users_thoma_OneDrive___University_of_Cambridge_Garmin_Projects_SessionSidekick_source_TuneTypeMenu_mc_8_22_stop:
+    }
+}
+[ @file = "C:\Users\thoma\OneDrive - University of Cambridge\Garmin Projects\SessionSidekick\source\TuneTypeMenu.mc"; @line = 1; ]
+<init> {
+}
